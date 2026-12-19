@@ -17,3 +17,5 @@ python3 scripts/package-packs.py
 `examples/` 保留可编辑的模型、Shader DSL 源码、资源平台宿主示例以及 Nebula 字幕/素材说明。资源平台示例需要宿主显式批准来源、解析清单并注册入口。示例资源 ID 保持与 Lattice 一致，便于切换到外置资源包。
 
 原始文件来自 [KasugaLibNext](https://github.com/KasugaLibGroup/KasugaLibNext)；字体的 OFL 授权随资源收录。
+
+需要从源码重建素材时，可运行 `scripts/generate-nebula-starship-obj.py`、`scripts/generate-cobalt-beach.py` 或 `scripts/cobalt-blue.py --music <本地音源>`。这些脚本写入演示包工作副本；打包脚本和正常构建不会运行生成器。
