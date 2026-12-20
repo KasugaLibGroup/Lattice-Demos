@@ -40,7 +40,7 @@ python3 scripts/package-packs.py postfx-presets
 退出游戏，把 `dist/lattice-postfx-presets.zip` 解压到实例的
 `config/lattice/script-content/lattice-demo-postfx-presets/`；确保 `pack.mcmeta`、
 `assets/` 和 `scripts/` 同级。在测试世界中按 Alt+1、Alt+2、Alt+3 切换，
-Alt+4 关闭。这个候选包已跑过脚本回归与独立 OpenGL 像素比对，等待发行版实机回归。
+Alt+4 关闭。已在官方 Lattice nightly `1.0.0-nightly-2c0beac6e506` 的隔离 Minecraft 客户端中验证：三组预设的着色器均就绪、参数正确并实际出帧；关闭后停止出帧。
 
 `examples/` 保留可编辑的模型、Shader DSL 源码、资源平台宿主示例以及 Nebula 字幕/素材说明。资源平台示例需要宿主显式批准来源、解析清单并注册入口。示例资源 ID 保持与 Lattice 一致，便于切换到外置资源包。
 

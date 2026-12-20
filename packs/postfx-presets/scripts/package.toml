@@ -1,4 +1,4 @@
-name = "@lattice/postfx-presets"
+name = "lattice_demo_postfx"
 engine = "lattice_javet:javet"
 version = "1.0.0"
 
