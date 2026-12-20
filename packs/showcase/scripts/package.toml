@@ -1,0 +1,7 @@
+name = "@lattice/showcase"
+engine = "lattice_javet:javet"
+version = "1.0.0"
+description = "Resource-pack demo controls built only on the public Lattice scripting API"
+
+[entry]
+client = ["showcase"]

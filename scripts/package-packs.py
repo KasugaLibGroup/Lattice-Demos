@@ -12,6 +12,9 @@ PACKS = {
     "cinematics-data": ("data", 48),
     "portal-chambers": ("data", 48),
     "postfx-presets": ("assets", 34),
+    "showcase": ("scripts", 48),
+    "ik-arm-client": ("assets", 34),
+    "ik-arm-data": ("data", 48),
 }
 
 
