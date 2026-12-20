@@ -11,6 +11,7 @@ PACKS = {
     "cinematics-client": ("assets", 34),
     "cinematics-data": ("data", 48),
     "portal-chambers": ("data", 48),
+    "postfx-presets": ("assets", 34),
 }
 
 

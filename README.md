@@ -28,6 +28,20 @@ python3 scripts/install-script-demo.py dist/lattice-portal-chambers.zip --instan
 放进存档的 `datapacks/`。进入新的单人测试世界后，用 `/trigger portal_start` 开始；
 `/trigger portal_exit` 返回。先退出游戏，再移除上述目录；测试世界单独保存。
 
+## PostFX Presets（候选）
+
+用同一个后处理图和三组预设参数，演示 Cinematic、Noir、Vivid 的实时切换。
+需要 Minecraft 1.21.1、NeoForge、Lattice 和通用 Javet 脚本引擎。
+
+```sh
+python3 scripts/package-packs.py postfx-presets
+```
+
+退出游戏，把 `dist/lattice-postfx-presets.zip` 解压到实例的
+`config/lattice/script-content/lattice-demo-postfx-presets/`；确保 `pack.mcmeta`、
+`assets/` 和 `scripts/` 同级。在测试世界中按 Alt+1、Alt+2、Alt+3 切换，
+Alt+4 关闭。这个候选包已跑过脚本回归与独立 OpenGL 像素比对，等待发行版实机回归。
+
 `examples/` 保留可编辑的模型、Shader DSL 源码、资源平台宿主示例以及 Nebula 字幕/素材说明。资源平台示例需要宿主显式批准来源、解析清单并注册入口。示例资源 ID 保持与 Lattice 一致，便于切换到外置资源包。
 
 原始文件来自 [KasugaLibNext](https://github.com/KasugaLibGroup/KasugaLibNext)；字体的 OFL 授权随资源收录。
